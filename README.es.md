@@ -6,7 +6,7 @@ Convierte las palabras que subrayas en tu Kindle en un **diccionario personal pa
 
 ![Diccionario, repaso y añadir](docs/screenshots/screens.png)
 
-**▶ Abrir la aplicación: `https://pvizosop13.github.io/kindle-vocab/`** *(la dirección aparece tras activar GitHub Pages; ver [Publicar tu propia copia](#publicar-tu-propia-copia))*
+**▶ Abrir la aplicación: `https://pvizosop13.github.io/kindle-vocab/`** *(¿quieres tu propia copia? Ver Publicar tu propia copia; ver [Publicar tu propia copia](#publicar-tu-propia-copia))*
 
 - Lee el `My Clippings.txt` del Kindle **y** las exportaciones HTML o de texto de la app de Kindle.
 - Guarda palabras sueltas, locuciones y latinismos (hasta 4 palabras por defecto); ignora citas largas, notas y marcadores.
