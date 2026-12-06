@@ -25,7 +25,7 @@ La herramienta solo conoce lo que **subrayas**. Mientras lees, en el Kindle o en
 
 ## Uso en el móvil, paso a paso
 
-1. Abre la aplicación en **Safari** (iPhone) o **Chrome** (Android) → *Compartir* → **Añadir a pantalla de inicio**. En iPhone esto importa: así Safari no borra los datos si pasan semanas sin abrirla.
+1. Abre la aplicación (copia y pega el link) en **Safari** (iPhone) o **Chrome** (Android) → *Compartir* → **Añadir a pantalla de inicio**. En iPhone esto importa: así Safari no borra los datos si pasan semanas sin abrirla.
 2. Pestaña **Añadir** → *Elegir archivos* y selecciona tus subrayados (ver [Cómo conseguir los subrayados](#cómo-conseguir-los-subrayados)). Verás cuántas palabras nuevas hay.
 3. En *Definiciones* pulsa **Copiar petición**, pégala en un chatbot (hay enlaces a Claude, ChatGPT y Gemini), copia **toda** su respuesta y pégala en el cuadro *Respuesta del chatbot* → **Añadir definiciones**.
 4. **Diccionario**: búscalas cuando quieras. **Repasar**: tarjetas con repetición espaciada (cajas de 0/1/3/7/16/35 días).
