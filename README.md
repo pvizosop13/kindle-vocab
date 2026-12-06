@@ -6,7 +6,7 @@ Turn the words you highlight on your Kindle into a **personal dictionary you can
 
 ![Dictionary, review and add screens](docs/screenshots/screens.png)
 
-**▶ Open the app: `https://pvizosop13.github.io/kindle-vocab/`** *(the address appears once GitHub Pages is on; see [Publish your own copy](#publish-your-own-copy))*
+**▶ Open the app: `https://pvizosop13.github.io/kindle-vocab/`** *(do you want your own copy?; see [Publish your own copy](#publish-your-own-copy))*
 
 - Reads Kindle's `My Clippings.txt` **and** the HTML/text exports of the Kindle app.
 - Keeps single words, idioms and Latin phrases (up to 4 words by default); ignores long quotations, notes and bookmarks.
@@ -25,7 +25,7 @@ The tool only knows what you **highlight**. While you read, on the Kindle or in 
 
 ## Using it on your phone, step by step
 
-1. Open the app in **Safari** (iPhone) or **Chrome** (Android) → *Share* → **Add to Home Screen**. On iPhone this matters: it stops Safari erasing the data if weeks pass without opening it.
+1. Open the app (by copying and pasting the link) in **Safari** (iPhone) or **Chrome** (Android) → *Share* → **Add to Home Screen**. On iPhone this matters: it stops Safari erasing the data if weeks pass without opening it.
 2. **Add** tab → *Choose files* and pick your highlights (see [Getting your highlights](#getting-your-highlights)). You will see how many new words there are.
 3. Under *Definitions* tap **Copy prompt**, paste it into a chatbot (links to Claude, ChatGPT and Gemini are there), copy its **whole** reply and paste it into *Chatbot reply* → **Add definitions**.
 4. **Dictionary**: look words up any time. **Review**: spaced-repetition cards (boxes of 0/1/3/7/16/35 days).
