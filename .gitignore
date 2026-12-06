@@ -1,0 +1,14 @@
+# Your personal data: never commit these by accident.
+data/
+site/
+*.tsv
+My Clippings*.txt
+!examples/**/My Clippings.txt
+exports/
+
+# The example data builds into docs/ (the public demo), which IS committed.
+examples/*/data/
+
+__pycache__/
+*.pyc
+.DS_Store

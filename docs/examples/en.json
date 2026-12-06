@@ -1,0 +1,6 @@
+{
+  "spleen": {"headword": "spleen", "kind": "word", "pos": "n.", "definition": "(Literary, dated) ill humour or melancholy; also the organ that filters the blood.", "synonym": "melancholy", "example": "A long walk was her cure for a fit of spleen.", "note": "In Moby-Dick: the narrator's low spirits."},
+  "drizzly": {"headword": "drizzly", "kind": "word", "pos": "adj.", "definition": "Characterized by fine, light rain.", "synonym": "damp", "example": "It was a grey, drizzly morning in the harbour.", "note": ""},
+  "hypos": {"headword": "hypos", "kind": "word", "pos": "n. pl.", "definition": "(Dated, informal) low spirits or depression; short for hypochondria.", "synonym": "the blues", "example": "A rainy week always gave him the hypos.", "note": "REVIEW. Archaic sense; check a historical dictionary."},
+  "high time": {"headword": "high time", "kind": "phrase", "pos": "idiom", "definition": "Past the moment when something should already have been done.", "synonym": "overdue", "example": "It's high time we repaired the roof.", "note": ""}
+}
